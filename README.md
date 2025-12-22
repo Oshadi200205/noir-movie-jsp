@@ -107,11 +107,3 @@ For more endpoints, check the **Controller** classes in the `controller/` direct
 - Implement an admin panel for managing movies, schedules, and seats.
 - Integrate an external payment gateway for handling transactions.
 
-## Contributors
-- **Your Name** - Project Owner and Developer
-- **Additional Contributors** - Name and Role (if applicable)
-
-## License
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-```
-
